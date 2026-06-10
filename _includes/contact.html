@@ -1,19 +1,31 @@
-<section class="section section-alt" id="contact">
+<section class="section" id="contact">
   <div class="container">
     <h2 class="section-title">Contact</h2>
     <p class="contact-intro">Interested in working together? Reach out — I'd love to hear from you.</p>
     <div class="contact-links">
       {% if site.email %}
-      <a href="mailto:{{ site.email }}" class="contact-link">Email</a>
+      <a href="mailto:{{ site.email }}" class="contact-link">
+        {% include icon.html name="mail" %}
+        <span>Email</span>
+      </a>
       {% endif %}
       {% if site.github_username %}
-      <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener noreferrer" class="contact-link">GitHub</a>
+      <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener noreferrer" class="contact-link">
+        {% include icon.html name="github" %}
+        <span>GitHub</span>
+      </a>
       {% endif %}
       {% if site.linkedin_username %}
-      <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener noreferrer" class="contact-link">LinkedIn</a>
+      <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener noreferrer" class="contact-link">
+        {% include icon.html name="linkedin" %}
+        <span>LinkedIn</span>
+      </a>
       {% endif %}
       {% if site.resume_url != "" %}
-      <a href="{{ site.resume_url }}" target="_blank" rel="noopener noreferrer" class="contact-link">Resume</a>
+      <a href="{{ site.resume_url }}" target="_blank" rel="noopener noreferrer" class="contact-link">
+        {% include icon.html name="resume" %}
+        <span>Resume</span>
+      </a>
       {% endif %}
     </div>
   </div>

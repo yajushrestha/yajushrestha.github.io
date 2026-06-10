@@ -1,10 +1,30 @@
-<section class="section" id="skills">
+<section class="section section-alt" id="skills">
   <div class="container">
     <h2 class="section-title">Skills</h2>
-    <div class="skills-grid">
+    <div class="skills-picker">
+      <div class="skills-tabs" role="tablist" aria-label="Skill categories">
+        {% for group in site.data.skills %}
+        <button
+          type="button"
+          class="skills-tab{% if forloop.first %} is-active{% endif %}"
+          role="tab"
+          id="skills-tab-{{ forloop.index }}"
+          aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"
+          aria-controls="skills-panel-{{ forloop.index }}"
+        >
+          {% include icon.html name=group.icon %}
+          <span>{{ group.category }}</span>
+        </button>
+        {% endfor %}
+      </div>
       {% for group in site.data.skills %}
-      <div class="skill-group">
-        <h3 class="skill-group-title">{{ group.category }}</h3>
+      <div
+        class="skills-panel{% if forloop.first %} is-active{% endif %}"
+        role="tabpanel"
+        id="skills-panel-{{ forloop.index }}"
+        aria-labelledby="skills-tab-{{ forloop.index }}"
+        {% unless forloop.first %}aria-hidden="true"{% endunless %}
+      >
         <ul class="skill-list">
           {% for skill in group.items %}
           <li>{{ skill }}</li>

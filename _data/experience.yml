@@ -1,0 +1,29 @@
+- company: Tekvortex
+  location: Sanepa
+  role: Senior Software Engineer
+  period: September 2021 – Present
+  highlights:
+    - Developed and maintained user interfaces for multiple projects at a risk intelligence company delivering critical insights for business continuity and resiliency.
+    - Built responsive, high-performance frontend solutions using Vue.js, vanilla JavaScript, Nuxt, and Django.
+    - Leveraged micro-frontend architecture for modular, scalable, and independently deployable applications.
+    - Worked within a microservices architecture to integrate distributed backend services and ensure efficient data flow.
+    - Optimized UI/UX for usability, accessibility, and performance across platforms.
+    - Led the frontend team by guiding development standards, reviewing code, and mentoring developers.
+
+- company: Cocolabs Solution
+  location: Maharajgunj
+  role: Web Developer
+  period: July 2019 – August 2021
+  highlights:
+    - Worked as a web developer with proficiency in Vue.js and Ruby on Rails.
+    - Handled front-end and back-end portions of the company's project websites.
+    - Contributed as part of the company's main project team.
+
+- company: Otonomis Pvt. Ltd.
+  location: Pepsicola
+  role: Jr. Web Developer
+  period: July 2018 – May 2019
+  highlights:
+    - Worked as a front-end JavaScript developer with proficiency in Vue.js.
+    - Completed an 8-month internship before being promoted to junior developer.
+    - Created a responsive website for the company's main project.

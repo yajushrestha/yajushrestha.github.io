@@ -1,10 +1,12 @@
 - category: Languages
+  icon: code
   items:
     - JavaScript
     - Python
     - Ruby
 
 - category: Frameworks
+  icon: layers
   items:
     - Vue.js
     - Nuxt
@@ -13,17 +15,20 @@
     - Node.js
 
 - category: Databases
+  icon: database
   items:
     - PostgreSQL
     - MySQL
     - MongoDB
 
 - category: Tools
+  icon: tool
   items:
     - Git
     - Docker
 
 - category: Professional
+  icon: users
   items:
     - Agile / Scrum
     - Code Reviews & Debugging

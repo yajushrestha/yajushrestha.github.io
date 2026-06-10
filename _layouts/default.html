@@ -26,6 +26,68 @@
           });
         });
       })();
+
+      (function () {
+        var items = document.querySelectorAll(".experience-item");
+        if (!items.length) return;
+
+        function setExperienceItemState(item, open) {
+          var trigger = item.querySelector(".experience-trigger");
+          var panel = item.querySelector(".experience-panel");
+          item.classList.toggle("is-open", open);
+          trigger.setAttribute("aria-expanded", String(open));
+          panel.setAttribute("aria-hidden", String(!open));
+        }
+
+        items.forEach(function (item) {
+          var trigger = item.querySelector(".experience-trigger");
+          if (!trigger) return;
+
+          trigger.addEventListener("click", function () {
+            var isOpen = item.classList.contains("is-open");
+
+            if (isOpen) {
+              setExperienceItemState(item, false);
+              return;
+            }
+
+            items.forEach(function (other) {
+              if (other !== item) setExperienceItemState(other, false);
+            });
+
+            setExperienceItemState(item, true);
+          });
+        });
+      })();
+
+      (function () {
+        var tabs = document.querySelectorAll(".skills-tab");
+        var panels = document.querySelectorAll(".skills-panel");
+        if (!tabs.length || !panels.length) return;
+
+        tabs.forEach(function (tab) {
+          tab.addEventListener("click", function () {
+            var panelId = tab.getAttribute("aria-controls");
+            var panel = document.getElementById(panelId);
+            if (!panel || tab.classList.contains("is-active")) return;
+
+            tabs.forEach(function (other) {
+              other.classList.remove("is-active");
+              other.setAttribute("aria-selected", "false");
+            });
+
+            panels.forEach(function (other) {
+              other.classList.remove("is-active");
+              other.setAttribute("aria-hidden", "true");
+            });
+
+            tab.classList.add("is-active");
+            tab.setAttribute("aria-selected", "true");
+            panel.classList.add("is-active");
+            panel.removeAttribute("aria-hidden");
+          });
+        });
+      })();
     </script>
   </body>
 </html>

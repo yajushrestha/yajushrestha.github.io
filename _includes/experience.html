@@ -1,0 +1,41 @@
+<section class="section section-alt" id="experience">
+  <div class="container">
+    <h2 class="section-title">Experience</h2>
+    <div class="experience-accordion">
+      {% for job in site.data.experience %}
+      <article class="experience-item{% if forloop.first %} is-open{% endif %}">
+        <button
+          class="experience-trigger"
+          type="button"
+          aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}"
+          aria-controls="experience-panel-{{ forloop.index }}"
+        >
+          <span class="experience-trigger-content">
+            <span class="experience-trigger-text">
+              <span class="experience-role">{{ job.role }}</span>
+              <span class="experience-company">{{ job.company }}{% if job.location %}, {{ job.location }}{% endif %}</span>
+            </span>
+            <span class="experience-period">{{ job.period }}</span>
+          </span>
+          <span class="experience-chevron" aria-hidden="true"></span>
+        </button>
+        <div
+          id="experience-panel-{{ forloop.index }}"
+          class="experience-panel"
+          aria-hidden="{% if forloop.first %}false{% else %}true{% endif %}"
+        >
+          <div class="experience-panel-inner">
+            {% if job.highlights %}
+            <ul class="experience-highlights">
+              {% for item in job.highlights %}
+              <li>{{ item }}</li>
+              {% endfor %}
+            </ul>
+            {% endif %}
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
