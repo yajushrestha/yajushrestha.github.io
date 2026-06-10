@@ -1,0 +1,39 @@
+- title: Portfolio Website
+  description: >
+    This very site — a responsive Jekyll template deployed on GitHub Pages.
+    Replace this entry with your own project details.
+  tech:
+    - Jekyll
+    - HTML
+    - CSS
+    - GitHub Pages
+  image: /assets/images/project-portfolio.jpg
+  live_url: https://yourusername.github.io
+  repo_url: https://github.com/yourusername/yourusername.github.io
+  placeholder: true
+
+- title: Task Manager App
+  description: >
+    A full-stack task management app with user authentication, real-time updates,
+    and a clean dashboard. (Example placeholder — replace with your project.)
+  tech:
+    - React
+    - Node.js
+    - PostgreSQL
+  image: /assets/images/project-tasks.jpg
+  live_url: https://example.com
+  repo_url: https://github.com/yourusername/task-manager
+  placeholder: true
+
+- title: Weather Dashboard
+  description: >
+    A weather dashboard that fetches live data from a public API and displays
+    forecasts with interactive charts. (Example placeholder — replace with your project.)
+  tech:
+    - JavaScript
+    - REST API
+    - Chart.js
+  image: /assets/images/project-weather.jpg
+  live_url: ""
+  repo_url: https://github.com/yourusername/weather-dashboard
+  placeholder: true

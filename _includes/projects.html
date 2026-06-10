@@ -1,0 +1,40 @@
+<section class="section section-alt" id="projects">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+      {% for project in site.data.projects %}
+      <article class="project-card{% if project.placeholder %} project-card--placeholder{% endif %}">
+        {% if project.image %}
+        <div class="project-image">
+          <img
+            src="{{ project.image | relative_url }}"
+            alt="{{ project.title }} screenshot"
+            loading="lazy"
+            onerror="this.parentElement.classList.add('project-image--fallback')"
+          >
+        </div>
+        {% endif %}
+        <div class="project-body">
+          <h3 class="project-title">{{ project.title }}</h3>
+          <p class="project-description">{{ project.description }}</p>
+          {% if project.tech %}
+          <ul class="project-tech">
+            {% for item in project.tech %}
+            <li>{{ item }}</li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+          <div class="project-links">
+            {% if project.live_url %}
+            <a href="{{ project.live_url }}" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            {% endif %}
+            {% if project.repo_url %}
+            <a href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">Source Code</a>
+            {% endif %}
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

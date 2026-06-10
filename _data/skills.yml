@@ -1,0 +1,25 @@
+- category: Languages
+  items:
+    - JavaScript
+    - Python
+    - TypeScript
+    - HTML & CSS
+
+- category: Frameworks
+  items:
+    - React
+    - Node.js
+    - Jekyll
+
+- category: Tools
+  items:
+    - Git
+    - GitHub
+    - VS Code
+    - Figma
+
+- category: Other
+  items:
+    - REST APIs
+    - Responsive Design
+    - Agile / Scrum

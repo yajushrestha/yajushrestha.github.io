@@ -1,0 +1,17 @@
+<section class="section" id="skills">
+  <div class="container">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      {% for group in site.data.skills %}
+      <div class="skill-group">
+        <h3 class="skill-group-title">{{ group.category }}</h3>
+        <ul class="skill-list">
+          {% for skill in group.items %}
+          <li>{{ skill }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

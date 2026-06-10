@@ -1,0 +1,26 @@
+title: Your Name
+description: Short portfolio tagline
+url: "https://yourusername.github.io"
+baseurl: ""
+
+email: you@example.com
+github_username: yourusername
+linkedin_username: yourusername
+resume_url: ""
+
+tagline: Software Developer
+about: |
+  A short bio goes here. Replace this with a few sentences about who you are,
+  what you do, and what you're passionate about.
+
+avatar: /assets/images/avatar.jpg
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
