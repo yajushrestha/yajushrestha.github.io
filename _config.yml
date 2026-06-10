@@ -1,26 +1,54 @@
-title: Your Name
-description: Short portfolio tagline
-url: "https://yourusername.github.io"
+title: Yaju Shrestha
+
+description: Senior Software Engineer building scalable, high-performance web applications with Vue.js, Nuxt, and Django.
+
+url: "https://yajushrestha.github.io"
+
 baseurl: ""
 
-email: you@example.com
-github_username: yourusername
-linkedin_username: yourusername
-resume_url: ""
 
-tagline: Software Developer
+
+email: shresthayaju@gmail.com
+
+github_username: yajushrestha
+
+linkedin_username: yaju-shrestha-79b50a161
+
+resume_url: "/assets/resume.pdf"
+
+
+
+tagline: Senior Software Engineer
+
 about: |
-  A short bio goes here. Replace this with a few sentences about who you are,
-  what you do, and what you're passionate about.
+
+  I'm a Senior Software Engineer at Tekvortex with over six years of experience building responsive, high-performance web applications. I specialize in Vue.js, Nuxt, and Django, and have worked with micro-frontend and microservices architectures to deliver scalable solutions for business-critical platforms.
+
+
+
+  Previously, I worked as a web developer at Cocolabs Solution and began my career as a Jr. Web Developer at Otonomis. I enjoy mentoring developers, reviewing code, and optimizing UI/UX for usability, accessibility, and performance.
+
+
 
 avatar: /assets/images/avatar.jpg
 
+
+
 plugins:
+
   - jekyll-feed
+
   - jekyll-sitemap
 
+
+
 exclude:
+
   - Gemfile
+
   - Gemfile.lock
+
   - README.md
+
   - LICENSE
+

@@ -1,39 +1,34 @@
-- title: Portfolio Website
+- title: Allons-y
   description: >
-    This very site — a responsive Jekyll template deployed on GitHub Pages.
-    Replace this entry with your own project details.
+    A social networking platform for the tourism sector where users can post and review
+    destinations, get a personalized newsfeed, and receive recommendations based on
+    their preferences. Handled database design, data pre-processing, migrations, seeding,
+    and converted OSM and XML data to MySQL via Python scripts.
   tech:
-    - Jekyll
-    - HTML
-    - CSS
-    - GitHub Pages
-  image: /assets/images/project-portfolio.jpg
-  live_url: https://yourusername.github.io
-  repo_url: https://github.com/yourusername/yourusername.github.io
-  placeholder: true
+    - Vue.js
+    - Python
+    - MySQL
 
-- title: Task Manager App
+- title: Help Circle
   description: >
-    A full-stack task management app with user authentication, real-time updates,
-    and a clean dashboard. (Example placeholder — replace with your project.)
+    An online lost-and-found platform where people can post about lost items, found items,
+    missing persons, and blood donation requests.
   tech:
-    - React
-    - Node.js
-    - PostgreSQL
-  image: /assets/images/project-tasks.jpg
-  live_url: https://example.com
-  repo_url: https://github.com/yourusername/task-manager
-  placeholder: true
+    - Web
+    - PHP
 
-- title: Weather Dashboard
+- title: Jaani Rakhau
   description: >
-    A weather dashboard that fetches live data from a public API and displays
-    forecasts with interactive charts. (Example placeholder — replace with your project.)
+    A cleanliness and first-aid information application that presents data in visual and
+    aural formats. Contributed by translating and writing JSON data for the content layer.
   tech:
     - JavaScript
-    - REST API
-    - Chart.js
-  image: /assets/images/project-weather.jpg
-  live_url: ""
-  repo_url: https://github.com/yourusername/weather-dashboard
-  placeholder: true
+    - JSON
+
+- title: Online Job Search
+  description: >
+    An online platform connecting job seekers with employers, built as a semester project
+    using foundational web technologies.
+  tech:
+    - HTML
+    - PHP

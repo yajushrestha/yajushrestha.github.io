@@ -2,24 +2,32 @@
   items:
     - JavaScript
     - Python
-    - TypeScript
-    - HTML & CSS
+    - Ruby
 
 - category: Frameworks
   items:
-    - React
+    - Vue.js
+    - Nuxt
+    - Django
+    - Ruby on Rails
     - Node.js
-    - Jekyll
+
+- category: Databases
+  items:
+    - PostgreSQL
+    - MySQL
+    - MongoDB
 
 - category: Tools
   items:
     - Git
-    - GitHub
-    - VS Code
-    - Figma
+    - Docker
 
-- category: Other
+- category: Professional
   items:
-    - REST APIs
-    - Responsive Design
     - Agile / Scrum
+    - Code Reviews & Debugging
+    - Client Communication
+    - Responsive Design
+    - Micro-frontend Architecture
+    - Microservices Integration
